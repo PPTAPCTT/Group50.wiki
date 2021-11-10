@@ -30,3 +30,4 @@ This is our group agile project , our group is No.50
 ## User Acceptance Test Results template
 [User Acceptance Test Results template](https://github.com/CTTyyds/Group50/wiki/User-Acceptance-Test-Results-template)
 ## Timpus
+[Timpus](https://cttyyds.github.io/Integrate/)
