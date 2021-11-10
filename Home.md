@@ -11,8 +11,8 @@ This is our group agile project , our group is No.50
 
 ## Stakeholder register
 [Stakeholder register](https://github.com/CTTyyds/Group50/wiki/Stakeholder-Register)
-## Presona
-[Presona](https://github.com/CTTyyds/Group50/wiki/Persona-template)
+## Persona
+[Persona](https://github.com/CTTyyds/Group50/wiki/Persona-template)
 
 ## Resource List
 [Resource List](https://github.com/CTTyyds/Group50/wiki/Resource-Requirement-List)
@@ -32,3 +32,4 @@ This is our group agile project , our group is No.50
 ## Timpus
 [Timpus](https://cttyyds.github.io/Integrate/)
 ## Github boards
+[Github boards](https://github.com/CTTyyds/Group50/projects)
