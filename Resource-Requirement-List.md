@@ -1,8 +1,3 @@
-
-
-<body class="stackedit">
-  <div class="stackedit__html"><p>Resource list</p >
-
 <table>
 <thead>
 <tr>
@@ -22,28 +17,28 @@
 <td>--</td>
 </tr>
 <tr>
-<td>1.0</td>
+<td>1.0 Planning</td>
 <td>Planning - prepare meeting</td>
 <td>Team member meeting (workshop)</td>
 <td>10 hours</td>
 <td>10x30$=300$</td>
 </tr>
 <tr>
-<td>2.0</td>
-<td>Design a website</td>
-<td>4 Laptop and Advertisement</td>
-<td>6 hours</td>
+<td>2.0 Design and develop</td>
+<td>Design a website (2.1 design logo/2.2 design personas/2.3 design web page)</td>
+<td>Laptop/logo designer/ux developer/web developer</td>
+<td>6 hours/4 Laptop/Advertisement/logo designer/ux designers/web developers</td>
 <td>6x50$=300$</td>
 </tr>
 <tr>
-<td>3.0</td>
-<td>Test descriptions to assist with verification</td>
-<td>Quality inspector</td>
-<td>4 hours</td>
+<td>3.0 Testing</td>
+<td>Test descriptions to assist with verification (3.1 user testing/3.2 unit testing)</td>
+<td>Quality inspector/Tester/Documentation</td>
+<td>4 hours/1 tester</td>
 <td>4x30$=120$</td>
 </tr>
 <tr>
-<td>4.0</td>
+<td>4.0 Closure</td>
 <td>Hosting</td>
 <td>2 years hosting</td>
 <td>2 hours</td>
