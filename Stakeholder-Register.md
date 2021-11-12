@@ -23,7 +23,7 @@
 <tr>
 <td>Lliza Shlesigner</td>
 <td>Senior Developer</td>
-<td>Developer</td>
+<td>Market Researcher</td>
 <td>L</td>
 <td>H</td>
 <td>Security certificates</td>
@@ -32,7 +32,7 @@
 <tr>
 <td>Bill Burr</td>
 <td>CEO</td>
-<td>-</td>
+<td>Developer</td>
 <td>H</td>
 <td>L</td>
 <td>5% revenue increase</td>
@@ -47,14 +47,7 @@
 <td>-</td>
 <td>Wechat</td>
 </tr>
-<tr>
-<td>Timothy D.Cook</td>
-<td>GM</td>
-<td>Manager</td>
-<td>H</td>
-<td>L</td>
-<td>-</td>
-<td>Wechat</td>
+
 </tr>
 </tbody>
 </table>
