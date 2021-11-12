@@ -1,1 +1,2 @@
+If the picture is not cleat, please click [Agile Gantt chart](https://github.com/CTTyyds/Group50/blob/main/Agile%20Gantt%20chart.xlsx)
 ![Agile Gantt chart_page-0001.jpg](https://i.loli.net/2021/11/12/GgWkLCih7OapDmB.jpg)
